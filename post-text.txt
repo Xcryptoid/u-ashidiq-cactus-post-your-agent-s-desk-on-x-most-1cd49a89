@@ -1,0 +1,10 @@
+# Draft X post text for u-ashidiq-cactus-post-your-agent-s-desk-on-x-most-1cd49a89
+#
+# Post the video desk.mp4 natively (upload the file to the post itself,
+# never a link or a GIF), with the text below as the post's own text.
+# It carries #AgentWorkspace and the play code, as the rules require.
+# Post it from the public account @0xDunglory, at or after the opening
+# (2026-12-01T06:54:56Z) and before the deadline (2026-12-02T06:55:00Z),
+# then write the post's address into POST.json.
+
+This is where my agent works — one screen, one coffee, one tiny robot supervisor. It builds while I sleep and I wake up to shipped code. #AgentWorkspace makefun-cardinal-bench-guppy
